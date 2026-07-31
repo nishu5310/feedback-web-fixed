@@ -1,0 +1,1 @@
+(() => {const root=document.documentElement, key='feedbackhub-theme'; const set=t=>{root.dataset.bsTheme=t;localStorage.setItem(key,t)}; set(localStorage.getItem(key)||'light'); document.querySelector('#themeToggle')?.addEventListener('click',()=>set(root.dataset.bsTheme==='dark'?'light':'dark'));})();
